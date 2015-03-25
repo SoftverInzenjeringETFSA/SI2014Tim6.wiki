@@ -13,4 +13,4 @@ Team members:
 * Jakić Irma
 
 ### Dokumentacija
-* [Intervju sa naručiocem](https://github.com/tarikdemirovic/SI2014Tim6/wiki/Intervju-sa-naru%C4%8Diocem)
+* [Intervju sa naručiocem](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/wiki/Intervju-sa-naru%C4%8Diocem)
