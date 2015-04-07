@@ -61,7 +61,7 @@ Da li se slažete da se razgovor snima?**
 **Objasnite nam način rada osoblja koje će biti uključeno u rad Sistema.**
 * Najčešće su to neke telefonske rezervacije. Planiramo da uvedemo i e-mail rezervacije gdje nam ljudi mogu poslati e-mail gdje bismo mi odgovorili na isti i potvrdili rezervaciju ili ako nema raspoloživih mjesta u tom trenutku predložili neki drugi termin. Što se tiče rezervacija putem telefon, tu smo u skorije vrijeme imali problema zbog toga što ,dok je čovjek na telefonu mora listati teku, tražiti termine, i to je poteško i nepregledno pa je vrlo bitno da možemo, kad nas čovjek nazove telefonom, da kažemo da li je tražena rezervacija moguća.
 
-**Koji podaci radnika će biti uneseni u Sistem, pored korisničkog imena i šfre?**
+**Koji podaci zaposlenika će biti uneseni u Sistem, pored korisničkog imena i šfre?**
 * Samo ime i prezime.
 
 **Da li se rezervacija sastoji isključivo od rezervacije stola ili postoji još nešto u sklopu rezervacije?**
@@ -73,7 +73,7 @@ Da li se slažete da se razgovor snima?**
 **Koji se podaci u Sistem unose pri rezervaciji?**
 * Ime i prezime. Određene goste možemo označiti kao VIP gosti, tako da im možemo dati određene prioritete, kao što su puštanje u VIP zonu. Zatim je to broj telefona, u slučaju da moramo pomjeriti neke rezervacije. Bilo bi nam korisno da možemo evidentirati ljude koji često dolaze u naš restoran.
 
-**Da li je potrebno unijeti detaljnije podatke za VIP klijente?**
+**Da li je potrebno unijeti detaljnije podatke za VIP goste?**
 * Na primjer, bilo bi korisno da možemo izvući po imenu i prezimenu koliko često neki određeni gost dolazi u naš restoran i kada je bio u njemu. Moramo imati tačnu informaciju koji je to korisnik.
 
 **Dakle, VIP korisnici trebaju biti uneseni u sistem?**
@@ -82,8 +82,8 @@ Da li se slažete da se razgovor snima?**
 **Da li treba postojati mogućnost unosa novih VIP korisnika?**
 * Naravno.
 
-**Kako klijent postaje VIP klijent?**
-* Šef odlučuje koji klijent može da bude VIP klijent.
+**Kako gostt postaje VIP gost?**
+* Šef odlučuje koji gost može da bude VIP gost.
 
 **Možete li nam dostaviti listu VIP korisnika?**
 * Nećemo vam dostaviti listu, nego kad mi počnemo koristiti Sistem ćemo u njega unijeti iste.
@@ -91,17 +91,17 @@ Da li se slažete da se razgovor snima?**
 **Da li je potreban unos broja nekog identifikacionog dokumenta za VIP korisnike?**
 * Nije.
 
-**Da li klijent eksplicitno može tražiti da bude VIP klijent?**
+**Da li gost eksplicitno može tražiti da bude VIP gost?**
 * To je isključivo nadležnost šefa, njegov slobodni izbor.
 
-**Ko  ima pristup podacima klijenata?**
-* Klijenta može unijeti osoba koja radi na rezervacijama, i treba da ga unese ako je to novi klijent. Ako je to već postojeći klijent, onda mora biti u stanju da ga brzo pronađe. Međutim, promociju klijenta u VIP ili degradaciju VIP klijenta u običnog obavlja šef.
+**Ko ima pristup podacima gostiju?**
+* Gosta može unijeti osoba koja radi na rezervacijama, i treba da ga unese ako je to novi gost. Ako je to već postojeći gost, onda mora biti u stanju da ga brzo pronađe. Međutim, promociju gosta u VIP ili degradaciju VIP gosta u običnog obavlja šef.
 
-**Kakav je proces u slučaju brisanja klijenta?**
-* Brisanje klijenta iz sistema nije neophodno, može se vršiti deaktiviranje istog, mada nam ni to ništa ne znači - ako je čovjek prestao dolaziti, prestao je dolaziti.
+**Kakav je proces u slučaju brisanja gosta?**
+* Brisanje gosta iz sistema nije neophodno, može se vršiti deaktiviranje istog, mada nam ni to ništa ne znači - ako je čovjek prestao dolaziti, prestao je dolaziti.
 
 **Za koliko osoba je moguće izvršiti rezervaciju (minimalno i maksimalno)?**
-* Zavisi od raspoloživog kapaciteta. Kad klijent zatraži stol za određeni broj ljudi, sistem treba da odgovori koliko ima raspoloživih stolova u standardnoj zoni i VIP zoni. Odnosno, kad nas klijent nazove moramo biti u stanju da po imenu nađemo i vidimo da li je on VIP korisnik i ako jest, onda mu možemo ponuditi mjesto u VIP zoni, a ako nije nudimo mu standardne stolove isključivo za ljude koji nisu VIP korisnici. U prijevodu, ako on traži, recimo, stol za četvero ljudi, moramo moći odmah da dobijemo listu slobodnih stolova u tom terminu koji mogu primiti četiri osobe. U slučaju da traži više ljudi da sjedi, na primjer za stolom za deset ljudi, mora mu izlistati kombinacije stolova koji mogu primiti deset osoba.
+* Zavisi od raspoloživog kapaciteta. Kad gost zatraži stol za određeni broj ljudi, sistem treba da odgovori koliko ima raspoloživih stolova u standardnoj zoni i VIP zoni. Odnosno, kad nas gost nazove moramo biti u stanju da po imenu nađemo i vidimo da li je on VIP korisnik i ako jest, onda mu možemo ponuditi mjesto u VIP zoni, a ako nije nudimo mu standardne stolove isključivo za ljude koji nisu VIP korisnici. U prijevodu, ako on traži, recimo, stol za četvero ljudi, moramo moći odmah da dobijemo listu slobodnih stolova u tom terminu koji mogu primiti četiri osobe. U slučaju da traži više ljudi da sjedi, na primjer za stolom za deset ljudi, mora mu izlistati kombinacije stolova koji mogu primiti deset osoba.
 
 **U kojem vremenskom periodu je moguće izvršiti rezervaciju?**
 * Tokom čitavog dana.
@@ -109,19 +109,19 @@ Da li se slažete da se razgovor snima?**
 **Koliko unaprijed je moguće vršiti rezervaciju?**
 * Nema ograničenja.
 
-**Da li klijenti plaćaju unaprijed rezervaciju, te kako se vrši plaćanje rezervacije?**
+**Da li gosti plaćaju unaprijed rezervaciju, te kako se vrši plaćanje rezervacije?**
 * Ne, ne naplaćuje se rezervacija. 
 
 **Postoje li još neka ograničenja pri rezervaciji stolova, osim VIP stolova?**
 * Imaju: stolovi za pušače i stolovi za nepušače.
 
-**Dakle, klijent će naglasiti traži li stol za pušače ili nepušače?**
+**Dakle, gost će naglasiti traži li stol za pušače ili nepušače?**
 * Da.
 
 **Kako funkcioniraju rezervacije za specijalne događaje poput rođendana, proslava i sl.?**
 * U principu to je isti proces kao za normalnu rezervaciju samo što se rezerviše praktično za više ljudi, tako da zauzima više stolova.
 
-**Da li klijent može imati specijalne zahtjeve koje Sistem treba zabilježiti u vidu komentara?**
+**Da li gost može imati specijalne zahtjeve koje Sistem treba zabilježiti u vidu komentara?**
 * Može.
 
 **Kako rezervaciju proglasite uspješno okončanom?**
@@ -131,32 +131,32 @@ Da li se slažete da se razgovor snima?**
 * Sat vremena.
 
 **Da li sistem treba podržati prestanak važenja rezervacije?**
-* Da (radnici) mogu jednostavno vidjeti u određenom trenutku, da može pogledati i dobiti listu rezervacija koje su istekle, poredane po vremenu tj. one koje su najviše istekle da budu prve.
+* Da (zaposlenici) mogu jednostavno vidjeti u određenom trenutku, da može pogledati i dobiti listu rezervacija koje su istekle, poredane po vremenu tj. one koje su najviše istekle da budu prve.
 
-**Da li je potrebno obraditi situaciju u kojoj stolovi nisu na istoj poziciji, a klijent to zahtjeva?**
-* Pošto ćemo imati neku šemu, onda je stvar odluke čovjeka koji radi rezervaciju odnosno vizuelno će moći vidjeti da li su stolovi jedni pored drugog, i bez obzira što u restoranu ima mjesta za deset ljudi, ako su to tri stola koja nisu na istoj poziciji može upozoriti klijenta i pitati ga da li on to želi tako ili da li želi da budu stolovi jedan pored drugog. Znači može mu odbiti rezervaciju bez obzira što ima dovoljno mjesta u restoranu.
+**Da li je potrebno obraditi situaciju u kojoj stolovi nisu na istoj poziciji, a gost to zahtjeva?**
+* Pošto ćemo imati neku šemu, onda je stvar odluke čovjeka koji radi rezervaciju odnosno vizuelno će moći vidjeti da li su stolovi jedni pored drugog, i bez obzira što u restoranu ima mjesta za deset ljudi, ako su to tri stola koja nisu na istoj poziciji može upozoriti gosta i pitati ga da li on to želi tako ili da li želi da budu stolovi jedan pored drugog. Znači može mu odbiti rezervaciju bez obzira što ima dovoljno mjesta u restoranu.
 
-**Da li svi radnici mogu vidjeti ko su klijenti?**
+**Da li svi zaposlenici mogu vidjeti ko su gosti?**
 * Imamo zaštitu, ne može bilo ko doći za kompjuter i ulogovat se u sistem nego to mogu samo ovi ljudi što rade na rezervacijama.
 
 **Koji je broj stolica koje Vaš restoran u nudi u slučaju specijalnih događaja?**
 * Za svaki stol je definisano koliko ima stolica.
 Trebamo imati mogućnost da možemo za stolove određivat koliko imaju stolica, ne znam sad tačno napamet koliko ima, ali za svaki stol moramo znati i samim tim donijeti odluku da li se može neka rezervacija unijeti.
 
-**Koliko dugo klijent može rezervirati sto?**
+**Koliko dugo gost može rezervirati sto?**
 * Možemo pretpostaviti da će svako sjediti oko dva sata i možemo reći čovjeku kada rezerviše recimo u sedam sati, da je potencijalno taj stol slobodan u devet sati. Ali da možemo na jednostavan način to vidjeti i odlučiti.
 
-**Kakva su pravila u vezi sa VIP klijentima?**
+**Kakva su pravila u vezi sa VIP gostima?**
 * Sa VIP korisnicima se nećemo igrat, oni ako su rezervisali stol njima stoji rezervacija, taj stol je zauzet dok oni ne odluče da odu. 
 
-**Dakle, rezrevacija stola kod VIP-a klijenta važi čitav dan?**
+**Dakle, rezrevacija stola kod VIP-a gosta važi čitav dan?**
 * Da, s tim da kad čovjek izađe iz restorana oslobađa se to mjesto.
 
-**Da li će u sklopu Sistema radniku biti prikazane i rezervacije koje su istekle?**
-* Rezervacija ističe potencijalno ako klijent nije došao samo što ćemo biti malo naklonjeniji VIP klijentima. 
+**Da li će u sklopu Sistema zaposleniku biti prikazane i rezervacije koje su istekle?**
+* Rezervacija ističe potencijalno ako gost nije došao samo što ćemo biti malo naklonjeniji VIP gostima. 
 Istianje je nevezano za to da li je čovjek došao ili nije došao.
 
-**Dakle, radnicima se prikazuju rezervacije koje su trenutno aktivne?**
+**Dakle, zaposlenicima se prikazuju rezervacije koje su trenutno aktivne?**
 * Da, sve rezervacije s tim da ima neki jasan indikator da li je VIP rezervacija ili ne.
 
 **Postoje li izvještaji koje sistem treba da generira?**
