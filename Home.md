@@ -15,4 +15,4 @@ Team members:
 ### Dokumentacija
 * [Intervju sa naručiocem](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/wiki/Intervju-sa-naru%C4%8Diocem)
 * [Ponuda_v2](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Ponuda_ver2.pdf) ([v1](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Ponuda_ver1.pdf))
-* [SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SRSSI.pdf)
+* [SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SRSSI_ver2.pdf)([v1](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SRSSI_ver1.pdf))
