@@ -18,3 +18,4 @@ Team members:
 * [SRS](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SRSSI_ver2.pdf)([v1](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SRSSI_ver1.pdf))
 * [UI Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/UISSI_ver1.pdf)
 * [System Design](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SysDesignSI_ver1.pdf)
+* [Uputstvo za postavljanje radnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Uputstvo_ver1.pdf)
