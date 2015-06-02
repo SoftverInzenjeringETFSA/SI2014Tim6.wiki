@@ -12,6 +12,10 @@ Team members:
 * Hodžić Elmir
 * Jakić Irma
 
+### Instalacija
+* [Uputstvo za instalaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/UputstvoZaInstalaciju.pdf)
+* [Instalacijska datoteka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/raw/master/Instalacija.zip)
+
 ### Dokumentacija
 * [Intervju sa naručiocem](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/wiki/Intervju-sa-naru%C4%8Diocem)
 * [Ponuda_v2](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Ponuda_ver2.pdf) ([v1](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Ponuda_ver1.pdf))
@@ -19,5 +23,3 @@ Team members:
 * [UI Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/UISSI_ver1.pdf)
 * [System Design](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SysDesignSI_ver1.pdf)
 * [Uputstvo za postavljanje radnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Uputstvo_ver1.pdf)
-* [Uputstvo za instalaciju](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/UputstvoZaInstalaciju.pdf)
-* [Instalacijska datoteka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/raw/master/Instalacija.zip)
