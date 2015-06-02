@@ -19,3 +19,5 @@ Team members:
 * [UI Specification](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/UISSI_ver1.pdf)
 * [System Design](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/SysDesignSI_ver1.pdf)
 * [Uputstvo za postavljanje radnog okruženja](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/blob/master/Uputstvo_ver1.pdf)
+* [Uputstvo za instalaciju]()
+* [Instalacijska datoteka](https://github.com/SoftverInzenjeringETFSA/SI2014Tim6/raw/master/Instalacija.zip)
